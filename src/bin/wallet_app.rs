@@ -1,4 +1,3 @@
-rust
 // src/bin/wallet.rs
 
 // This file will contain the main entry point for the command-line wallet application.

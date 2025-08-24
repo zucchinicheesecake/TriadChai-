@@ -1,4 +1,3 @@
-rust
 use crate::mining::config::MiningConfig;
 use crate::mining::miner::Miner;
 use crate::network::protocol::{MiningTask, MiningResult}; // Assuming these exist
