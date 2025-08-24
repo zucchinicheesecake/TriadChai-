@@ -1,6 +1,6 @@
-use crate::mining::config::MiningConfig;
-use crate::mining::miner::Miner;
-use crate::network::protocol::{MiningTask, MiningResult}; // Assuming these exist
+// use app::crates::mining::config::MiningConfig;
+use app::crates::mining::miner::Miner;
+// use app::crates::network::protocol::{MiningTask, MiningResult}; // Assuming these exist
 
 fn main() {
     // TODO: Implement command-line interface (CLI) using a crate like `clap`.
@@ -47,27 +47,5 @@ mod tests {
     #[test]
     fn it_works() {
         assert_eq!(2 + 2, 4);
-    }
-}
-
-// Placeholder modules to satisfy the compiler during initial development
-// These will be replaced by actual implementations
-mod mining {
-    pub mod config {
-        // TODO: Implement MiningConfig struct and loading logic
-        // pub struct MiningConfig { ... }
-        // impl MiningConfig { pub fn load_from_file(path: &str) -> Result<Self, String> { ... } }
-    }
-    pub mod miner {
-        // TODO: Implement Miner struct and mining logic
-        // pub struct Miner { config: super::config::MiningConfig }
-        // impl Miner { pub fn new(config: super::config::MiningConfig) -> Self { ... } pub fn mine(&mut self, task: &super::super::network::protocol::MiningTask) -> super::super::network::protocol::MiningResult { ... } }
-    }
-}
-mod network {
-    pub mod protocol {
-        // TODO: Define network message types
-        // pub struct MiningTask { pub difficulty: u64 }
-        // pub struct MiningResult { pub proof: Vec<u8> }
     }
 }

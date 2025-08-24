@@ -1,6 +1,12 @@
 rust
 use rust_decimal::Decimal;
 use rust_decimal_macros::dec;
+use serde::{Serialize, Deserialize};
+
+#[derive(Serialize, Deserialize, Debug, Clone)]
+pub struct GeometricProof {
+    pub proof_data: Vec<u8>,
+}
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct Point {

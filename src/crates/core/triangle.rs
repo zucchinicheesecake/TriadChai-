@@ -241,8 +241,3 @@ mod tests {
         assert!(!triangle.is_valid());
     }
 }
-
-rust
-pub mod triangle {
-    // Module content goes here
-}

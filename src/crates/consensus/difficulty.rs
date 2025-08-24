@@ -36,3 +36,14 @@ rust
 // at a certain percentage. This prevents drastic changes that could destabilize the network
 // or lead to boom/bust cycles in mining activity.
 // The length of the difficulty adjustment period (number of blocks or time) also affects smoothness.
+
+#[derive(Clone, Debug)]
+pub struct Difficulty {
+    pub target_zeros: usize,
+}
+
+impl Difficulty {
+    pub fn target_zeros(&self) -> usize {
+        self.target_zeros
+    }
+}

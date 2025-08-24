@@ -1,12 +1,19 @@
-rust
-use super::fractal::{FractalTriangle, TriangleState};
-use super::geometry::Point;
-use super::triangle::Triangle;
-use rust_decimal::Decimal;
-use rust_decimal::prelude::*;
+use crate::core::block::{Block, BlockHeader};
+use crate::core::geometry::GeometricProof;
 
-/// Creates the initial equilateral triangle for the fractal generation.
-pub fn create_genesis_triangle() -> FractalTriangle {
-    // Define vertices for an equilateral triangle.
-    // Using precise decimal values for accuracy.
-    let v
+pub fn create_genesis_block() -> Block {
+    Block {
+        header: BlockHeader {
+            previous_hash: "0".to_string(),
+            merkle_root: "0".to_string(),
+            timestamp: 0,
+            nonce: 0,
+            difficulty: 0,
+            block_reward: 0,
+        },
+        triangle_transactions: vec![],
+        geometric_proof: GeometricProof {
+            proof_data: vec![],
+        },
+    }
+}
